@@ -1,0 +1,1491 @@
+{
+  "method": "AST decision proxy: 1 + if/if-expression/loop/except/assert + extra Boolean operands + comprehension generators/filters; nested function/class bodies excluded from parent. Physical span includes docstrings/comments. Not Radon CC or MI.",
+  "baseline": {
+    "__init__.py": {
+      "lines": 3,
+      "functions": 0,
+      "max_span": 0,
+      "max_decision_score": 0,
+      "detail": []
+    },
+    "__main__.py": {
+      "lines": 2,
+      "functions": 0,
+      "max_span": 0,
+      "max_decision_score": 0,
+      "detail": []
+    },
+    "api.py": {
+      "lines": 180,
+      "functions": 13,
+      "max_span": 23,
+      "max_decision_score": 11,
+      "detail": [
+        {
+          "name": "_solver_slot",
+          "line": 23,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "_rate_limit",
+          "line": 31,
+          "span": 1,
+          "decision_score": 1
+        },
+        {
+          "name": "_client_ip",
+          "line": 33,
+          "span": 6,
+          "decision_score": 4
+        },
+        {
+          "name": "security_headers",
+          "line": 45,
+          "span": 12,
+          "decision_score": 7
+        },
+        {
+          "name": "health",
+          "line": 70,
+          "span": 1,
+          "decision_score": 1
+        },
+        {
+          "name": "create_scenario",
+          "line": 73,
+          "span": 19,
+          "decision_score": 6
+        },
+        {
+          "name": "_plan_json",
+          "line": 93,
+          "span": 4,
+          "decision_score": 7
+        },
+        {
+          "name": "_forecast_summary",
+          "line": 97,
+          "span": 6,
+          "decision_score": 3
+        },
+        {
+          "name": "what_if",
+          "line": 105,
+          "span": 23,
+          "decision_score": 11
+        },
+        {
+          "name": "assistant",
+          "line": 130,
+          "span": 4,
+          "decision_score": 2
+        },
+        {
+          "name": "reject_transfer",
+          "line": 137,
+          "span": 20,
+          "decision_score": 8
+        },
+        {
+          "name": "detail",
+          "line": 159,
+          "span": 7,
+          "decision_score": 4
+        },
+        {
+          "name": "spa_fallback",
+          "line": 173,
+          "span": 8,
+          "decision_score": 6
+        }
+      ]
+    },
+    "domain.py": {
+      "lines": 124,
+      "functions": 4,
+      "max_span": 35,
+      "max_decision_score": 52,
+      "detail": [
+        {
+          "name": "validate_plan",
+          "line": 90,
+          "span": 35,
+          "decision_score": 52
+        },
+        {
+          "name": "__post_init__",
+          "line": 15,
+          "span": 3,
+          "decision_score": 6
+        },
+        {
+          "name": "__post_init__",
+          "line": 29,
+          "span": 3,
+          "decision_score": 4
+        },
+        {
+          "name": "__post_init__",
+          "line": 48,
+          "span": 3,
+          "decision_score": 6
+        }
+      ]
+    },
+    "fefo.py": {
+      "lines": 335,
+      "functions": 10,
+      "max_span": 170,
+      "max_decision_score": 66,
+      "detail": [
+        {
+          "name": "simulate_fefo",
+          "line": 80,
+          "span": 170,
+          "decision_score": 66
+        },
+        {
+          "name": "project_expiry_waste",
+          "line": 261,
+          "span": 75,
+          "decision_score": 35
+        },
+        {
+          "name": "accounted_quantity",
+          "line": 25,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "total_demand",
+          "line": 62,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_served",
+          "line": 64,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_unmet",
+          "line": 66,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_expired",
+          "line": 68,
+          "span": 1,
+          "decision_score": 1
+        },
+        {
+          "name": "quantity_in_transit_at_horizon",
+          "line": 70,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "total_safety_stock_shortfall_unit_days",
+          "line": 73,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "daily_records",
+          "line": 76,
+          "span": 2,
+          "decision_score": 2
+        }
+      ]
+    },
+    "forecasting.py": {
+      "lines": 240,
+      "functions": 14,
+      "max_span": 38,
+      "max_decision_score": 15,
+      "detail": [
+        {
+          "name": "_validate",
+          "line": 43,
+          "span": 9,
+          "decision_score": 9
+        },
+        {
+          "name": "is_finite",
+          "line": 54,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "classify_demand",
+          "line": 58,
+          "span": 14,
+          "decision_score": 9
+        },
+        {
+          "name": "_naive",
+          "line": 74,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "_moving_average",
+          "line": 78,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "_ses",
+          "line": 83,
+          "span": 4,
+          "decision_score": 2
+        },
+        {
+          "name": "_holt",
+          "line": 89,
+          "span": 9,
+          "decision_score": 4
+        },
+        {
+          "name": "_croston_sba",
+          "line": 100,
+          "span": 15,
+          "decision_score": 6
+        },
+        {
+          "name": "_seasonal_naive",
+          "line": 117,
+          "span": 5,
+          "decision_score": 3
+        },
+        {
+          "name": "_holt_winters_additive",
+          "line": 124,
+          "span": 14,
+          "decision_score": 5
+        },
+        {
+          "name": "_candidate_models",
+          "line": 143,
+          "span": 16,
+          "decision_score": 1
+        },
+        {
+          "name": "_score",
+          "line": 161,
+          "span": 7,
+          "decision_score": 6
+        },
+        {
+          "name": "rolling_origin_backtest",
+          "line": 170,
+          "span": 31,
+          "decision_score": 14
+        },
+        {
+          "name": "forecast_demand",
+          "line": 203,
+          "span": 38,
+          "decision_score": 15
+        }
+      ]
+    },
+    "generator.py": {
+      "lines": 144,
+      "functions": 2,
+      "max_span": 88,
+      "max_decision_score": 39,
+      "detail": [
+        {
+          "name": "generate_scenario",
+          "line": 57,
+          "span": 88,
+          "decision_score": 39
+        },
+        {
+          "name": "sample",
+          "line": 91,
+          "span": 8,
+          "decision_score": 6
+        }
+      ]
+    },
+    "models.py": {
+      "lines": 92,
+      "functions": 7,
+      "max_span": 11,
+      "max_decision_score": 6,
+      "detail": [
+        {
+          "name": "_nonnegative_int",
+          "line": 6,
+          "span": 5,
+          "decision_score": 4
+        },
+        {
+          "name": "__post_init__",
+          "line": 22,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 37,
+          "span": 4,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 56,
+          "span": 11,
+          "decision_score": 6
+        },
+        {
+          "name": "arrival_day",
+          "line": 69,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 80,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 91,
+          "span": 2,
+          "decision_score": 1
+        }
+      ]
+    },
+    "multiperiod.py": {
+      "lines": 311,
+      "functions": 3,
+      "max_span": 295,
+      "max_decision_score": 169,
+      "detail": [
+        {
+          "name": "plan_multiperiod",
+          "line": 17,
+          "span": 295,
+          "decision_score": 169
+        },
+        {
+          "name": "var",
+          "line": 34,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "add",
+          "line": 121,
+          "span": 5,
+          "decision_score": 3
+        }
+      ]
+    },
+    "planning.py": {
+      "lines": 356,
+      "functions": 15,
+      "max_span": 127,
+      "max_decision_score": 85,
+      "detail": [
+        {
+          "name": "scenario_specs",
+          "line": 14,
+          "span": 12,
+          "decision_score": 7
+        },
+        {
+          "name": "_history_map",
+          "line": 28,
+          "span": 4,
+          "decision_score": 4
+        },
+        {
+          "name": "build_forecasts",
+          "line": 34,
+          "span": 7,
+          "decision_score": 3
+        },
+        {
+          "name": "_usable_committed_arrivals",
+          "line": 43,
+          "span": 3,
+          "decision_score": 6
+        },
+        {
+          "name": "_initial_usable",
+          "line": 48,
+          "span": 2,
+          "decision_score": 5
+        },
+        {
+          "name": "_stress_lot_caps",
+          "line": 52,
+          "span": 27,
+          "decision_score": 14
+        },
+        {
+          "name": "plan_greedy",
+          "line": 81,
+          "span": 46,
+          "decision_score": 54
+        },
+        {
+          "name": "plan_milp_static",
+          "line": 129,
+          "span": 127,
+          "decision_score": 85
+        },
+        {
+          "name": "plan_milp",
+          "line": 257,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "plan_to_replay",
+          "line": 264,
+          "span": 4,
+          "decision_score": 3
+        },
+        {
+          "name": "evaluate_plan",
+          "line": 270,
+          "span": 9,
+          "decision_score": 10
+        },
+        {
+          "name": "build_stress_demands",
+          "line": 281,
+          "span": 12,
+          "decision_score": 7
+        },
+        {
+          "name": "validate_forecast_replay",
+          "line": 295,
+          "span": 15,
+          "decision_score": 5
+        },
+        {
+          "name": "validate_donor_stress",
+          "line": 312,
+          "span": 45,
+          "decision_score": 22
+        },
+        {
+          "name": "add",
+          "line": 192,
+          "span": 6,
+          "decision_score": 3
+        }
+      ]
+    },
+    "risk.py": {
+      "lines": 139,
+      "functions": 4,
+      "max_span": 53,
+      "max_decision_score": 26,
+      "detail": [
+        {
+          "name": "_wilson",
+          "line": 33,
+          "span": 7,
+          "decision_score": 4
+        },
+        {
+          "name": "_fold_level_errors",
+          "line": 42,
+          "span": 11,
+          "decision_score": 4
+        },
+        {
+          "name": "bootstrap_forecast_paths",
+          "line": 55,
+          "span": 53,
+          "decision_score": 26
+        },
+        {
+          "name": "estimate_stockout_risk",
+          "line": 110,
+          "span": 30,
+          "decision_score": 23
+        }
+      ]
+    },
+    "service.py": {
+      "lines": 98,
+      "functions": 5,
+      "max_span": 29,
+      "max_decision_score": 15,
+      "detail": [
+        {
+          "name": "plan_validation_issues",
+          "line": 14,
+          "span": 9,
+          "decision_score": 7
+        },
+        {
+          "name": "select_replayable_plan",
+          "line": 25,
+          "span": 17,
+          "decision_score": 8
+        },
+        {
+          "name": "selection_summary",
+          "line": 44,
+          "span": 7,
+          "decision_score": 9
+        },
+        {
+          "name": "run_scenario",
+          "line": 53,
+          "span": 29,
+          "decision_score": 15
+        },
+        {
+          "name": "answer_question",
+          "line": 84,
+          "span": 15,
+          "decision_score": 14
+        }
+      ]
+    }
+  },
+  "astra": {
+    "__init__.py": {
+      "lines": 3,
+      "functions": 0,
+      "max_span": 0,
+      "max_decision_score": 0,
+      "detail": []
+    },
+    "__main__.py": {
+      "lines": 2,
+      "functions": 0,
+      "max_span": 0,
+      "max_decision_score": 0,
+      "detail": []
+    },
+    "api.py": {
+      "lines": 318,
+      "functions": 20,
+      "max_span": 38,
+      "max_decision_score": 12,
+      "detail": [
+        {
+          "name": "_solver_slot",
+          "line": 52,
+          "span": 7,
+          "decision_score": 2
+        },
+        {
+          "name": "_planning_errors",
+          "line": 62,
+          "span": 9,
+          "decision_score": 3
+        },
+        {
+          "name": "_read_snapshot",
+          "line": 73,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "_get_snapshot",
+          "line": 80,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "_commit_snapshot",
+          "line": 84,
+          "span": 3,
+          "decision_score": 2
+        },
+        {
+          "name": "_rate_limit",
+          "line": 89,
+          "span": 6,
+          "decision_score": 2
+        },
+        {
+          "name": "_client_ip",
+          "line": 97,
+          "span": 6,
+          "decision_score": 3
+        },
+        {
+          "name": "security_headers",
+          "line": 106,
+          "span": 9,
+          "decision_score": 5
+        },
+        {
+          "name": "validation_error",
+          "line": 118,
+          "span": 6,
+          "decision_score": 2
+        },
+        {
+          "name": "_plan_json",
+          "line": 151,
+          "span": 3,
+          "decision_score": 3
+        },
+        {
+          "name": "_forecast_summary",
+          "line": 156,
+          "span": 15,
+          "decision_score": 3
+        },
+        {
+          "name": "_snapshot_json",
+          "line": 173,
+          "span": 8,
+          "decision_score": 1
+        },
+        {
+          "name": "health",
+          "line": 184,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "create_scenario",
+          "line": 189,
+          "span": 13,
+          "decision_score": 3
+        },
+        {
+          "name": "current_scenario",
+          "line": 205,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "what_if",
+          "line": 211,
+          "span": 31,
+          "decision_score": 12
+        },
+        {
+          "name": "assistant",
+          "line": 245,
+          "span": 6,
+          "decision_score": 2
+        },
+        {
+          "name": "reject_transfer",
+          "line": 254,
+          "span": 38,
+          "decision_score": 10
+        },
+        {
+          "name": "detail",
+          "line": 295,
+          "span": 7,
+          "decision_score": 4
+        },
+        {
+          "name": "spa_fallback",
+          "line": 311,
+          "span": 8,
+          "decision_score": 6
+        }
+      ]
+    },
+    "domain.py": {
+      "lines": 160,
+      "functions": 8,
+      "max_span": 10,
+      "max_decision_score": 11,
+      "detail": [
+        {
+          "name": "_integer",
+          "line": 17,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "_identifier",
+          "line": 21,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "_money",
+          "line": 25,
+          "span": 7,
+          "decision_score": 5
+        },
+        {
+          "name": "__getattr__",
+          "line": 156,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "__post_init__",
+          "line": 45,
+          "span": 10,
+          "decision_score": 11
+        },
+        {
+          "name": "__post_init__",
+          "line": 68,
+          "span": 9,
+          "decision_score": 11
+        },
+        {
+          "name": "__post_init__",
+          "line": 85,
+          "span": 3,
+          "decision_score": 4
+        },
+        {
+          "name": "__post_init__",
+          "line": 100,
+          "span": 8,
+          "decision_score": 10
+        }
+      ]
+    },
+    "fefo.py": {
+      "lines": 335,
+      "functions": 10,
+      "max_span": 170,
+      "max_decision_score": 66,
+      "detail": [
+        {
+          "name": "simulate_fefo",
+          "line": 80,
+          "span": 170,
+          "decision_score": 66
+        },
+        {
+          "name": "project_expiry_waste",
+          "line": 261,
+          "span": 75,
+          "decision_score": 35
+        },
+        {
+          "name": "accounted_quantity",
+          "line": 25,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "total_demand",
+          "line": 62,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_served",
+          "line": 64,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_unmet",
+          "line": 66,
+          "span": 1,
+          "decision_score": 2
+        },
+        {
+          "name": "total_expired",
+          "line": 68,
+          "span": 1,
+          "decision_score": 1
+        },
+        {
+          "name": "quantity_in_transit_at_horizon",
+          "line": 70,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "total_safety_stock_shortfall_unit_days",
+          "line": 73,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "daily_records",
+          "line": 76,
+          "span": 2,
+          "decision_score": 2
+        }
+      ]
+    },
+    "forecasting.py": {
+      "lines": 240,
+      "functions": 14,
+      "max_span": 38,
+      "max_decision_score": 15,
+      "detail": [
+        {
+          "name": "_validate",
+          "line": 43,
+          "span": 9,
+          "decision_score": 9
+        },
+        {
+          "name": "is_finite",
+          "line": 54,
+          "span": 2,
+          "decision_score": 2
+        },
+        {
+          "name": "classify_demand",
+          "line": 58,
+          "span": 14,
+          "decision_score": 9
+        },
+        {
+          "name": "_naive",
+          "line": 74,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "_moving_average",
+          "line": 78,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "_ses",
+          "line": 83,
+          "span": 4,
+          "decision_score": 2
+        },
+        {
+          "name": "_holt",
+          "line": 89,
+          "span": 9,
+          "decision_score": 4
+        },
+        {
+          "name": "_croston_sba",
+          "line": 100,
+          "span": 15,
+          "decision_score": 6
+        },
+        {
+          "name": "_seasonal_naive",
+          "line": 117,
+          "span": 5,
+          "decision_score": 3
+        },
+        {
+          "name": "_holt_winters_additive",
+          "line": 124,
+          "span": 14,
+          "decision_score": 5
+        },
+        {
+          "name": "_candidate_models",
+          "line": 143,
+          "span": 16,
+          "decision_score": 1
+        },
+        {
+          "name": "_score",
+          "line": 161,
+          "span": 7,
+          "decision_score": 6
+        },
+        {
+          "name": "rolling_origin_backtest",
+          "line": 170,
+          "span": 31,
+          "decision_score": 14
+        },
+        {
+          "name": "forecast_demand",
+          "line": 203,
+          "span": 38,
+          "decision_score": 15
+        }
+      ]
+    },
+    "generator.py": {
+      "lines": 144,
+      "functions": 2,
+      "max_span": 88,
+      "max_decision_score": 39,
+      "detail": [
+        {
+          "name": "generate_scenario",
+          "line": 57,
+          "span": 88,
+          "decision_score": 39
+        },
+        {
+          "name": "sample",
+          "line": 91,
+          "span": 8,
+          "decision_score": 6
+        }
+      ]
+    },
+    "models.py": {
+      "lines": 92,
+      "functions": 7,
+      "max_span": 11,
+      "max_decision_score": 6,
+      "detail": [
+        {
+          "name": "_nonnegative_int",
+          "line": 6,
+          "span": 5,
+          "decision_score": 4
+        },
+        {
+          "name": "__post_init__",
+          "line": 22,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 37,
+          "span": 4,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 56,
+          "span": 11,
+          "decision_score": 6
+        },
+        {
+          "name": "arrival_day",
+          "line": 69,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 80,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__post_init__",
+          "line": 91,
+          "span": 2,
+          "decision_score": 1
+        }
+      ]
+    },
+    "multiperiod.py": {
+      "lines": 564,
+      "functions": 25,
+      "max_span": 45,
+      "max_decision_score": 19,
+      "detail": [
+        {
+          "name": "_batch_key",
+          "line": 59,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "_initial_lots",
+          "line": 170,
+          "span": 7,
+          "decision_score": 3
+        },
+        {
+          "name": "_purchase_options",
+          "line": 179,
+          "span": 34,
+          "decision_score": 19
+        },
+        {
+          "name": "_transfer_options",
+          "line": 215,
+          "span": 24,
+          "decision_score": 14
+        },
+        {
+          "name": "_add_lot_states",
+          "line": 241,
+          "span": 7,
+          "decision_score": 2
+        },
+        {
+          "name": "_build_variables",
+          "line": 250,
+          "span": 45,
+          "decision_score": 14
+        },
+        {
+          "name": "_procurement_constraints",
+          "line": 297,
+          "span": 18,
+          "decision_score": 8
+        },
+        {
+          "name": "_flow_constraints",
+          "line": 317,
+          "span": 30,
+          "decision_score": 15
+        },
+        {
+          "name": "_lots_by_medicine",
+          "line": 349,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "_demand_constraints",
+          "line": 356,
+          "span": 12,
+          "decision_score": 6
+        },
+        {
+          "name": "_fefo_constraints",
+          "line": 370,
+          "span": 24,
+          "decision_score": 9
+        },
+        {
+          "name": "_releasable_supply",
+          "line": 396,
+          "span": 20,
+          "decision_score": 5
+        },
+        {
+          "name": "_donor_constraints",
+          "line": 418,
+          "span": 40,
+          "decision_score": 18
+        },
+        {
+          "name": "_dispatch_constraints",
+          "line": 460,
+          "span": 12,
+          "decision_score": 8
+        },
+        {
+          "name": "_storage_constraints",
+          "line": 474,
+          "span": 15,
+          "decision_score": 7
+        },
+        {
+          "name": "_safety_constraints",
+          "line": 491,
+          "span": 14,
+          "decision_score": 7
+        },
+        {
+          "name": "_decode_solution",
+          "line": 507,
+          "span": 24,
+          "decision_score": 10
+        },
+        {
+          "name": "plan_multiperiod",
+          "line": 533,
+          "span": 32,
+          "decision_score": 7
+        },
+        {
+          "name": "kind",
+          "line": 74,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "medicine",
+          "line": 78,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "label",
+          "line": 82,
+          "span": 2,
+          "decision_score": 1
+        },
+        {
+          "name": "variable",
+          "line": 101,
+          "span": 9,
+          "decision_score": 1
+        },
+        {
+          "name": "constraint",
+          "line": 111,
+          "span": 10,
+          "decision_score": 3
+        },
+        {
+          "name": "solve",
+          "line": 122,
+          "span": 14,
+          "decision_score": 1
+        },
+        {
+          "name": "build",
+          "line": 159,
+          "span": 9,
+          "decision_score": 2
+        }
+      ]
+    },
+    "planning.py": {
+      "lines": 373,
+      "functions": 15,
+      "max_span": 127,
+      "max_decision_score": 85,
+      "detail": [
+        {
+          "name": "scenario_specs",
+          "line": 15,
+          "span": 12,
+          "decision_score": 7
+        },
+        {
+          "name": "_history_map",
+          "line": 29,
+          "span": 4,
+          "decision_score": 4
+        },
+        {
+          "name": "build_forecasts",
+          "line": 35,
+          "span": 7,
+          "decision_score": 3
+        },
+        {
+          "name": "_usable_committed_arrivals",
+          "line": 44,
+          "span": 3,
+          "decision_score": 6
+        },
+        {
+          "name": "_initial_usable",
+          "line": 49,
+          "span": 2,
+          "decision_score": 5
+        },
+        {
+          "name": "_stress_lot_caps",
+          "line": 53,
+          "span": 27,
+          "decision_score": 14
+        },
+        {
+          "name": "plan_greedy",
+          "line": 82,
+          "span": 46,
+          "decision_score": 54
+        },
+        {
+          "name": "plan_milp_static",
+          "line": 130,
+          "span": 127,
+          "decision_score": 85
+        },
+        {
+          "name": "plan_milp",
+          "line": 258,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "plan_to_replay",
+          "line": 265,
+          "span": 4,
+          "decision_score": 3
+        },
+        {
+          "name": "evaluate_plan",
+          "line": 287,
+          "span": 9,
+          "decision_score": 10
+        },
+        {
+          "name": "build_stress_demands",
+          "line": 298,
+          "span": 12,
+          "decision_score": 7
+        },
+        {
+          "name": "validate_forecast_replay",
+          "line": 312,
+          "span": 15,
+          "decision_score": 5
+        },
+        {
+          "name": "validate_donor_stress",
+          "line": 329,
+          "span": 45,
+          "decision_score": 22
+        },
+        {
+          "name": "add",
+          "line": 193,
+          "span": 6,
+          "decision_score": 3
+        }
+      ]
+    },
+    "risk.py": {
+      "lines": 139,
+      "functions": 4,
+      "max_span": 53,
+      "max_decision_score": 26,
+      "detail": [
+        {
+          "name": "_wilson",
+          "line": 33,
+          "span": 7,
+          "decision_score": 4
+        },
+        {
+          "name": "_fold_level_errors",
+          "line": 42,
+          "span": 11,
+          "decision_score": 4
+        },
+        {
+          "name": "bootstrap_forecast_paths",
+          "line": 55,
+          "span": 53,
+          "decision_score": 26
+        },
+        {
+          "name": "estimate_stockout_risk",
+          "line": 110,
+          "span": 30,
+          "decision_score": 23
+        }
+      ]
+    },
+    "security.py": {
+      "lines": 111,
+      "functions": 8,
+      "max_span": 27,
+      "max_decision_score": 17,
+      "detail": [
+        {
+          "name": "normalize_peer",
+          "line": 10,
+          "span": 11,
+          "decision_score": 7
+        },
+        {
+          "name": "__init__",
+          "line": 34,
+          "span": 17,
+          "decision_score": 9
+        },
+        {
+          "name": "_expire",
+          "line": 52,
+          "span": 4,
+          "decision_score": 3
+        },
+        {
+          "name": "_sweep",
+          "line": 57,
+          "span": 9,
+          "decision_score": 4
+        },
+        {
+          "name": "_allow_overflow",
+          "line": 67,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "allow",
+          "line": 73,
+          "span": 27,
+          "decision_score": 17
+        },
+        {
+          "name": "clear",
+          "line": 101,
+          "span": 6,
+          "decision_score": 1
+        },
+        {
+          "name": "counts",
+          "line": 108,
+          "span": 4,
+          "decision_score": 1
+        }
+      ]
+    },
+    "service.py": {
+      "lines": 232,
+      "functions": 9,
+      "max_span": 31,
+      "max_decision_score": 14,
+      "detail": [
+        {
+          "name": "plan_validation_issues",
+          "line": 63,
+          "span": 19,
+          "decision_score": 7
+        },
+        {
+          "name": "select_replayable_plan",
+          "line": 84,
+          "span": 25,
+          "decision_score": 8
+        },
+        {
+          "name": "selection_summary",
+          "line": 111,
+          "span": 8,
+          "decision_score": 9
+        },
+        {
+          "name": "plan_candidates",
+          "line": 121,
+          "span": 12,
+          "decision_score": 2
+        },
+        {
+          "name": "estimate_scenario_risk",
+          "line": 135,
+          "span": 23,
+          "decision_score": 6
+        },
+        {
+          "name": "analyze_scenario",
+          "line": 160,
+          "span": 24,
+          "decision_score": 5
+        },
+        {
+          "name": "run_scenario",
+          "line": 186,
+          "span": 8,
+          "decision_score": 3
+        },
+        {
+          "name": "answer_question",
+          "line": 196,
+          "span": 4,
+          "decision_score": 1
+        },
+        {
+          "name": "answer_from_context",
+          "line": 202,
+          "span": 31,
+          "decision_score": 14
+        }
+      ]
+    },
+    "store.py": {
+      "lines": 118,
+      "functions": 10,
+      "max_span": 19,
+      "max_decision_score": 5,
+      "detail": [
+        {
+          "name": "__init__",
+          "line": 34,
+          "span": 7,
+          "decision_score": 4
+        },
+        {
+          "name": "_next_generation",
+          "line": 42,
+          "span": 4,
+          "decision_score": 1
+        },
+        {
+          "name": "put",
+          "line": 47,
+          "span": 8,
+          "decision_score": 2
+        },
+        {
+          "name": "read",
+          "line": 56,
+          "span": 7,
+          "decision_score": 2
+        },
+        {
+          "name": "read_values",
+          "line": 64,
+          "span": 17,
+          "decision_score": 5
+        },
+        {
+          "name": "commit",
+          "line": 82,
+          "span": 19,
+          "decision_score": 5
+        },
+        {
+          "name": "clear",
+          "line": 102,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__getitem__",
+          "line": 106,
+          "span": 5,
+          "decision_score": 2
+        },
+        {
+          "name": "__contains__",
+          "line": 112,
+          "span": 3,
+          "decision_score": 1
+        },
+        {
+          "name": "__len__",
+          "line": 116,
+          "span": 3,
+          "decision_score": 1
+        }
+      ]
+    },
+    "validation.py": {
+      "lines": 133,
+      "functions": 3,
+      "max_span": 45,
+      "max_decision_score": 25,
+      "detail": [
+        {
+          "name": "_transfer_issues",
+          "line": 7,
+          "span": 45,
+          "decision_score": 25
+        },
+        {
+          "name": "_order_issues",
+          "line": 54,
+          "span": 43,
+          "decision_score": 25
+        },
+        {
+          "name": "validate_plan",
+          "line": 99,
+          "span": 35,
+          "decision_score": 16
+        }
+      ]
+    }
+  }
+}

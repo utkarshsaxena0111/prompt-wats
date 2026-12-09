@@ -1,0 +1,12 @@
+{
+ "desktop": {
+  "welcome": [],
+  "full": [],
+  "horizontalOverflow": false
+ },
+ "mobile": {
+  "welcome": [],
+  "full": [],
+  "horizontalOverflow": false
+ }
+}

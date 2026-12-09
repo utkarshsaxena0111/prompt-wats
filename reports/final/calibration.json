@@ -1,0 +1,87 @@
+{
+  "poisson": {
+    "mae": 3.500045716776151,
+    "rmse": 4.474411240237479,
+    "wape": 0.23333638111841007,
+    "bias": -0.8400747191076315,
+    "coverage80": 0.7333333333333333,
+    "coverage90": 0.8666666666666667,
+    "predicted_stockout": 0.5063333333333334,
+    "observed_stockout": 0.6333333333333333,
+    "brier": 0.2659766666666667,
+    "baseline_mae": {
+      "naive": 3.8095238095238093,
+      "moving_average_7": 3.320408163265306,
+      "seasonal_naive_7": 4.233333333333333
+    },
+    "exact_baseline_forecast_and_paths": true
+  },
+  "weekly": {
+    "mae": 3.6113222047919646,
+    "rmse": 4.694378174569103,
+    "wape": 0.25755736559901937,
+    "bias": -0.11612251628356503,
+    "coverage80": 0.7666666666666667,
+    "coverage90": 0.8,
+    "predicted_stockout": 0.5139999999999999,
+    "observed_stockout": 0.6,
+    "brier": 0.2638962962962963,
+    "baseline_mae": {
+      "naive": 9.221428571428572,
+      "moving_average_7": 6.501020408163265,
+      "seasonal_naive_7": 4.011904761904762
+    },
+    "exact_baseline_forecast_and_paths": true
+  },
+  "lumpy": {
+    "mae": 9.061592111308782,
+    "rmse": 15.225495322030971,
+    "wape": 1.3582686248214446,
+    "bias": -2.1060344450020962,
+    "coverage80": 0.4666666666666667,
+    "coverage90": 0.4666666666666667,
+    "predicted_stockout": 0.28844444444444445,
+    "observed_stockout": 0.7,
+    "brier": 0.5307822222222222,
+    "baseline_mae": {
+      "naive": 9.376190476190477,
+      "moving_average_7": 9.531972789115647,
+      "seasonal_naive_7": 10.290476190476191
+    },
+    "exact_baseline_forecast_and_paths": true
+  },
+  "shift": {
+    "mae": 17.438665250795584,
+    "rmse": 18.19143341116311,
+    "wape": 0.6913573159650882,
+    "bias": -17.438665250795584,
+    "coverage80": 0.0,
+    "coverage90": 0.0,
+    "predicted_stockout": 0.5753333333333334,
+    "observed_stockout": 1.0,
+    "brier": 0.1902666666666667,
+    "baseline_mae": {
+      "naive": 17.590476190476192,
+      "moving_average_7": 17.095238095238095,
+      "seasonal_naive_7": 17.095238095238095
+    },
+    "exact_baseline_forecast_and_paths": true
+  },
+  "zero": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "wape": null,
+    "bias": 0.0,
+    "coverage80": 1.0,
+    "coverage90": 1.0,
+    "predicted_stockout": 0.0,
+    "observed_stockout": 0.0,
+    "brier": 0.0,
+    "baseline_mae": {
+      "naive": 0.0,
+      "moving_average_7": 0.0,
+      "seasonal_naive_7": 0.0
+    },
+    "exact_baseline_forecast_and_paths": true
+  }
+}

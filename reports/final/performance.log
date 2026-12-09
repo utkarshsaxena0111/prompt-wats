@@ -1,0 +1,13 @@
+baseline small 0 exit 0
+candidate small 0 exit 0
+baseline large 0 exit 0
+candidate large 0 exit 0
+candidate small 1 exit 0
+baseline small 1 exit 0
+candidate large 1 exit 0
+baseline large 1 exit 0
+baseline small 2 exit 0
+candidate small 2 exit 0
+baseline large 2 exit 0
+candidate large 2 exit 0
+EXIT_CODE=0

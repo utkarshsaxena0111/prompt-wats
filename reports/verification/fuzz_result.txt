@@ -1,0 +1,1 @@
+168 runs (seeds 7,11,61-72; 6 archetypes; 4x3x21 and 3x2x14; 1.5 s solver limit): 0 exceptions, 0 issues

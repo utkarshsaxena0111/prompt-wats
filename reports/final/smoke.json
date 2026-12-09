@@ -1,0 +1,86 @@
+{
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "uvicorn",
+    "medsupply.api:app",
+    "--no-proxy-headers",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "42749"
+  ],
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "GET",
+      "path": "/openapi.json",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/scenarios",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/detail",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/assistant",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/what-if",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce",
+      "expected": 200,
+      "observed": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/reject-transfer",
+      "expected": 409,
+      "observed": 409
+    },
+    {
+      "method": "POST",
+      "path": "/api/scenarios",
+      "expected": 422,
+      "observed": 422
+    },
+    {
+      "method": "GET",
+      "path": "/api/scenarios/missing",
+      "expected": 404,
+      "observed": 404
+    }
+  ],
+  "errors": [],
+  "frontend_dist_exists": false,
+  "transfer_rejection": "No transfer in smoke seed; full regression tests exercise real transfer rejection.",
+  "frontend_http": "Not tested: production dist absent",
+  "server_log": "INFO:     Started server process [6048]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:42749 (Press CTRL+C to quit)\nINFO:     127.0.0.1:55508 - \"GET /health HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"GET /health HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"GET /openapi.json HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"POST /api/scenarios HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"GET /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"GET /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/detail HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"POST /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/assistant HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"POST /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/what-if HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"GET /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55508 - \"POST /api/scenarios/7db1145a-1c85-4e1e-a6bb-3442174564ce/reject-transfer HTTP/1.1\" 409 Conflict\nINFO:     127.0.0.1:55508 - \"POST /api/scenarios HTTP/1.1\" 422 Unprocessable Content\nINFO:     127.0.0.1:55508 - \"GET /api/scenarios/missing HTTP/1.1\" 404 Not Found\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [6048]\n"
+}

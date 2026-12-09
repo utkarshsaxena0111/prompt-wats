@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medsupply-intelligence"
+version = "7.6.1"
+description = "Predictive medicine inventory, FEFO simulation and constrained supply planning"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "hypothesis>=6.100", "httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

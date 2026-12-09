@@ -1,0 +1,1055 @@
+{
+  "collision": {
+    "baseline": {
+      "status": "multiperiod_no_incumbent",
+      "objective": null
+    },
+    "astra": {
+      "status": "multiperiod_optimal",
+      "objective": 0.00099
+    }
+  },
+  "cases": [
+    {
+      "seed": 7,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 31,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 32,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_incumbent",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_incumbent",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 33,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 34,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 35,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 36,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 38,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 39,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 40,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 41,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 45,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 46,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 48,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 49,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 50,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_incumbent",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_incumbent",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 51,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 52,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 53,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 54,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 55,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 56,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 57,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 58,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 59,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 60,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 61,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 62,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 63,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 64,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 65,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 66,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 67,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 68,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_incumbent",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_incumbent",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 69,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 70,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 71,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 72,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 100,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 101,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 102,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 103,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 104,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 105,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 106,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 107,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 108,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 109,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 110,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 111,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 112,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 113,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 114,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 115,
+      "policy": "greedy",
+      "milp_status": "multiperiod_no_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_no_incumbent",
+          "accepted": false,
+          "reasons": [
+            "optimizer returned no usable incumbent"
+          ]
+        },
+        {
+          "policy": "greedy",
+          "status": "greedy",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 116,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 117,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 118,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_incumbent",
+      "solver_seconds": 0.08,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_incumbent",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "seed": 119,
+      "policy": "multiperiod_milp",
+      "milp_status": "multiperiod_optimal",
+      "solver_seconds": 0.001,
+      "conservation": true,
+      "attempts": [
+        {
+          "policy": "multiperiod_milp",
+          "status": "multiperiod_optimal",
+          "accepted": true,
+          "reasons": []
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
